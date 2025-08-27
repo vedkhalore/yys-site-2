@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yuva Shakti Sangathan – Sangathan, Sangharsh, Safalta</title>
+  <meta name="description" content="Yuva Shakti Sangathan – Empowering youth, building nation. Join the movement, explore schemes, and register instantly." />
+  <meta name="keywords" content="Yuva Shakti Sangathan, YSS, youth movement, India politics, schemes, registration, Skill 360, Sakhi Suraksha, Healthy Bharat, Local to Global" />
+  <link rel="canonical" href="https://vedkhalore.github.io/yss-site/" />
+  <meta property="og:title" content="Yuva Shakti Sangathan – Sangathan, Sangharsh, Safalta" />
+  <meta property="og:description" content="Join YSS to skill up, stay safe, get healthy, and go from local to global." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vedkhalore.github.io/yss-site/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: '#FF9933',
+            emerald: '#138808',
+            yss: '#0ea5a4'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Alpine -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <style>
+    :root{font-family:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+    .font-heading{font-family:'Poppins',system-ui}
+    html{scroll-behavior:smooth}
+    section{scroll-margin-top:84px}
+    :focus-visible{outline:3px solid #0ea5a4; outline-offset:2px; border-radius:8px}
+  </style>
+
+  <!-- Schema.org Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Yuva Shakti Sangathan",
+    "url": "https://vedkhalore.github.io/yss-site/",
+    "logo": "",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-white via-teal-50/60 to-white text-gray-800" data-site-type="Official website - Yuva Shakti Sangathan">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:bg-white focus:p-2 focus:rounded">Skip to content</a>
+
+<!-- Top Ribbon -->
+<div class="h-1.5 w-full bg-gradient-to-r from-saffron via-white to-emerald"></div>
+<div class="text-center text-xs py-2 bg-white/70 backdrop-blur">
+  <span class="px-2 py-1 rounded-full border">Site by <strong>Durvas Ramteke</strong> & <strong>Ved Khalore</strong></span>
+</div>
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-white/70 backdrop-blur border-b" x-data="{open:false}">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center gap-4" role="navigation" aria-label="Primary">
+    <a href="#hero" class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-full shadow bg-gradient-to-tr from-saffron via-white to-emerald grid place-items-center text-white font-heading font-bold" aria-hidden="true">YS</div>
+      <div class="leading-tight">
+        <div class="font-heading font-semibold text-lg">Yuva Shakti Sangathan</div>
+        <div class="text-[11px] text-gray-600">Sangathan, Sangharsh, Safalta.</div>
+      </div>
+    </a>
+
+    <nav class="ml-auto hidden md:flex items-center gap-6 text-sm">
+      <a href="#register" class="hover:text-yss font-medium">Register</a>
+      <a href="#about" class="hover:text-yss">About</a>
+      <a href="#vision" class="hover:text-yss">Vision</a>
+      <a href="#schemes" class="hover:text-yss">Schemes</a>
+      <a href="#team" class="hover:text-yss">Team</a>
+    </nav>
+
+    <button class="md:hidden ml-auto px-3 py-2 border rounded" aria-expanded="false" aria-controls="mobile-nav" @click="open=!open; $el.setAttribute('aria-expanded', open)">Menu</button>
+  </div>
+
+  <div id="mobile-nav" class="md:hidden" x-show="open" x-transition>
+    <div class="px-4 pb-4 flex flex-col gap-2 border-t bg-white/90 backdrop-blur">
+      <a href="#register" class="py-2">Register</a>
+      <a href="#about" class="py-2">About</a>
+      <a href="#vision" class="py-2">Vision</a>
+      <a href="#schemes" class="py-2">Schemes</a>
+      <a href="#team" class="py-2">Team</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<main id="main" class="max-w-7xl mx-auto px-4 py-12">
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="font-heading text-4xl md:text-5xl font-extrabold leading-tight">Empowering youth, building nation.</h1>
+      <p class="mt-3 text-lg text-gray-700 max-w-xl">Join Yuva Shakti Sangathan to skill up, stay safe, get healthy, and go from <em>local to global</em>. We are a youth-first movement focused on skills, dignity and development.</p>
+      <div class="mt-6 flex gap-3">
+        <a href="#register" class="px-5 py-3 rounded-xl shadow bg-yss text-white font-semibold hover:opacity-90 transition">Register Now</a>
+        <a href="#schemes" class="px-5 py-3 rounded-xl border hover:bg-gray-50 transition">Explore Schemes</a>
+      </div>
+      <p class="mt-6 text-sm text-gray-600"><span class="inline-block mr-4">Official: <strong>Yuva Shakti Sangathan</strong></span><span class="inline-block">Type: <strong>Political Youth Movement / Registered Party</strong></span></p>
+    </div>
+
+    <div class="bg-white/80 rounded-2xl border shadow p-6">
+      <h3 class="font-heading font-semibold">Quick Snapshot</h3>
+      <ul class="mt-3 space-y-2 text-sm text-gray-700">
+        <li><strong>Mission Skill 360</strong> – 1-year paid fellowship (?15,000/month) with real community & startup projects.</li>
+        <li><strong>Sakhi Suraksha Grid</strong> – Verified safe-routes, live patrols, distress video calling.</li>
+        <li><strong>Healthy Bharat Card</strong> – AI-based annual predictive health checks & Youth Health Corps.</li>
+        <li><strong>Local to Global</strong> – Export support and Market-without-middlemen events.</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<!-- REGISTRATION -->
+<section id="register" class="py-10 border-t">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex items-center gap-3 mb-4">
+      <span class="w-2 h-8 bg-yss rounded"></span>
+      <h2 class="font-heading text-2xl font-bold">Registration & Contribution</h2>
+    </div>
+    <p class="text-gray-600 mb-4">Become a member, volunteer, or contributor – choose any mode below: inline form, QR scan, or open in a new tab.</p>
+
+    <div class="grid lg:grid-cols-3 gap-6 items-start">
+      <div class="lg:col-span-2 p-3 rounded-2xl border shadow bg-white/80">
+        <iframe id="regForm" src="https://forms.gle/qdes1s1YwnfyNTys7" class="w-full h-[500px] rounded-xl border" frameborder="0"></iframe>
+        <div class="mt-3 flex gap-2">
+          <button class="px-3 py-2 border rounded" onclick="toggleIframe()">Toggle View</button>
+          <button class="px-3 py-2 border rounded" onclick="copyLink()">Copy Form Link</button>
+        </div>
+      </div>
+      <div class="p-4 rounded-2xl border shadow bg-white/80 flex flex-col items-center text-center">
+        <h4 class="font-heading font-semibold mb-2">Scan QR to Register</h4>
+        <img id="qrCode" src="https://api.qrserver.com/v1/create-qr-code/?data=https://forms.gle/qdes1s1YwnfyNTys7&size=150x150" alt="YSS Registration QR" class="rounded-lg"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-10 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-heading text-2xl font-bold mb-4">About Yuva Shakti Sangathan</h2>
+    <p class="text-gray-700">This is the official website of Yuva Shakti Sangathan. We think that India’s youth are not just the leaders of tomorrow – they are the force of today. We aim to empower, equip, and unite them for social, economic, and technological growth.</p>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision" class="py-10">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-heading text-2xl font-bold mb-4">Vision</h2>
+    <p class="text-gray-700">Our vision is a India where youth are skilled, secure, healthy, globally competitive, and actively shaping society with integrity and courage.</p>
+  </div>
+</section>
+
+<!-- SCHEMES -->
+<section id="schemes" class="py-10 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-heading text-2xl font-bold mb-6">Flagship Schemes</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Mission Skill 360</h4>
+        <p>1-year paid National Skill Fellowship for graduates with community/startup projects & local Skill Labs.</p>
+      </div>
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Sakhi Suraksha Grid</h4>
+        <p>GPS-enabled safe-route app, live police patrols, and instant distress video calling. Paid Return to Work fellowship for women.</p>
+      </div>
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Healthy Bharat Card</h4>
+        <p>AI-based annual predictive health checkups & Youth Health Corps for mental health awareness and first aid in schools/colleges.</p>
+      </div>
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Local to Global Mission</h4>
+        <p>Export support cells for artisans/farmers/MSMEs, branding, digital marketing & “Market Without Middlemen” sales events.</p>
+      </div>
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Digital Pehla Kadam</h4>
+        <p>Innovation corners in schools, “Earn While You Learn” internships for students 11–12, including govt schools.</p>
+      </div>
+      <div class="p-4 border rounded-xl shadow bg-white/80">
+        <h4 class="font-semibold font-heading mb-2">Green Guardian Program</h4>
+        <p>Youth teams monitor air & water quality with dashboards and plant urban micro-forests with paid internships.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="py-10">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-heading text-2xl font-bold mb-6">Team</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="border p-4 rounded-xl shadow bg-white/80 text-center">
+        <div class="w-20 h-20 rounded-full mx-auto bg-gray-200 mb-2 grid place-items-center font-heading font-bold text-xl">VK</div>
+        <h4 class="font-semibold font-heading">Ved Khalore</h4>
+        <p class="text-gray-600 text-sm">Founder & Designer</p>
+      </div>
+      <div class="border p-4 rounded-xl shadow bg-white/80 text-center">
+        <div class="w-20 h-20 rounded-full mx-auto bg-gray-200 mb-2 grid place-items-center font-heading font-bold text-xl">DR</div>
+        <h4 class="font-semibold font-heading">Durvas Ramteke</h4>
+        <p class="text-gray-600 text-sm">Technical Lead</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-10 py-6 bg-white/70 backdrop-blur border-t text-center text-sm text-gray-600">
+  &copy; 2025 Yuva Shakti Sangathan. All rights reserved.
+</footer>
+
+<!-- Scripts -->
+<script>
+  function toggleIframe(){
+    const iframe = document.getElementById('regForm');
+    iframe.style.height = iframe.style.height==='500px'?'800px':'500px';
+  }
+
+  function copyLink(){
+    navigator.clipboard.writeText('https://forms.gle/qdes1s1YwnfyNTys7').then(()=>alert('Form link copied!'));
+  }
+
+  // Highlight nav links on scroll
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('header nav a');
+  window.addEventListener('scroll',()=>{
+    let scrollPos = window.scrollY + 100;
+    sections.forEach(sec=>{
+      if(scrollPos >= sec.offsetTop && scrollPos < sec.offsetTop + sec.offsetHeight){
+        navLinks.forEach(a=>a.classList.remove('text-yss','font-semibold'));
+        const active = document.querySelector(`header nav a[href="#${sec.id}"]`);
+        if(active){active.classList.add('text-yss','font-semibold')}
+      }
+    })
+  });
+</script>
+
+</body>
+</html>
+
+
+
